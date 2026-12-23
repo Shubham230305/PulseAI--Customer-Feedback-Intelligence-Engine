@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments (root, backend, frontend)
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+frontend/.venv/
+
+# Environment variables & secrets
+.env
+backend/.env
+frontend/.env
+*.key
+*.pem
+
+# Databases & runtime data
+*.db
+*.sqlite
+*.sqlite3
+backend/data/private/
+backend/data/uploads/
+backend/data/cache/
+.cache/
+
+# Model weights & Hugging Face caches
+backend/models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.joblib
+*.pkl
+hf_cache/
+
+# Generated evaluation / export artifacts (keep directory)
+backend/reports/*
+!backend/reports/.gitkeep
+frontend/assets/*.png
+!frontend/assets/.gitkeep
+
+# Testing & tooling
+.pytest_cache/
+backend/.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Local notes
+INTERVIEW_GUIDE.md
+INTERVIEW_PREP.md

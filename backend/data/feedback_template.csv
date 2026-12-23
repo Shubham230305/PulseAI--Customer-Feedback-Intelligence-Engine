@@ -1,0 +1,4 @@
+feedback_id,feedback_text,date,product,category,rating,sentiment,priority
+FB-0001,"Example: App crashes whenever I try to upload a receipt on Android.",2026-11-15,PulseMobile,Technical,1,Negative,High
+FB-0002,"Example: Delivery arrived two days early and packaging was intact.",2026-11-16,PulseHome,Delivery,5,Positive,Low
+FB-0003,"Example: Pricing is reasonable compared to competitors, though onboarding could be clearer.",2026-11-17,PulseCloud,Pricing,3,Neutral,Medium

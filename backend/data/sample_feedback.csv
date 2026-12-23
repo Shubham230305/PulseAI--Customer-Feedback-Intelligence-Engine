@@ -1,0 +1,232 @@
+feedback_id,feedback_text,date,product,category,rating,sentiment,priority,is_synthetic
+FB-0001,Really impressed by how intuitive the new onboarding flow and workspace layout are.,2026-08-23,PulseDesk,Product Quality,4,Positive,Low,True
+FB-0002,Eco-friendly packaging kept everything intact and delivery was right on time.,2026-08-23,PulseHome,Delivery,5,Positive,Low,True
+FB-0003,Finish scratches far too easily even during normal desk use.,2026-08-24,PulsePay,Product Quality,2,Negative,Medium,True
+FB-0004,Uptime has been mostly steady lately with only one brief hiccup earlier this month.,2026-08-24,PulseHome,Reliability,3,Neutral,Medium,True
+FB-0005,"The mid-tier plan covers most needs, but I wish there were a pay-as-you-go option.",2026-08-26,PulsePay,Pricing,3,Neutral,Medium,True
+FB-0006,Standard tier does the job for our budget; nothing surprising good or bad about the invoice.,2026-08-26,PulseDesk,Pricing,3,Neutral,Medium,True
+FB-0007,App freezes on the checkout screen and I was charged twice without an order confirmation!,2026-08-27,PulseCloud,Technical,1,Negative,Critical,True
+FB-0008,Starter tier removed API access without grandfathering existing loyal customers.,2026-08-27,PulseMobile,Pricing,1,Negative,High,True
+FB-0009,The plastic latch feels flimsy compared to the previous generation of PulseCloud.,2026-08-27,PulseCloud,Product Quality,2,Negative,Medium,True
+FB-0010,Transparent pricing and switching to the annual plan saved our team nearly 20%.,2026-08-28,PulseDesk,Pricing,5,Positive,Low,True
+FB-0011,Design is clean enough; performance is average compared to similar tools we tested.,2026-08-28,PulseDesk,Product Quality,3,Neutral,Low,True
+FB-0012,"Reliability is acceptable overall, though status alerts could arrive a bit sooner.",2026-08-29,PulseCloud,Reliability,3,Neutral,Medium,True
+FB-0013,"Reliability is acceptable overall, though status alerts could arrive a bit sooner.",2026-08-29,PulseCloud,Reliability,3,Neutral,Medium,True
+FB-0014,Severe memory leak causes PulseMobile to crash after five minutes of use on iOS.,2026-08-30,PulseMobile,Technical,1,Negative,Critical,True
+FB-0015,Service keeps dropping connections and throwing gateway timeout errors all afternoon.,2026-08-31,PulsePay,Reliability,1,Negative,Critical,True
+FB-0016,Features cover our core workflow; we neither love nor dislike the recent redesign.,2026-08-31,PulseMobile,Product Quality,3,Neutral,Low,True
+FB-0017,Maya from customer support resolved my migration issue in under ten minutes!,2026-09-01,PulseHome,Customer Support,5,Positive,Low,True
+FB-0018,Love the clean interface and snappy keyboard shortcuts; saves our team hours every week.,2026-09-01,PulseHome,Product Quality,4,Positive,Low,True
+FB-0019,Notifications arrive hours late or do not show up at all on Android.,2026-09-02,PulseCloud,Technical,2,Negative,High,True
+FB-0020,Payment gateway timed out mid-transaction and still deducted money from my card.,2026-09-03,PulseMobile,Technical,1,Negative,Critical,True
+FB-0021,Data export fails with a 500 server error whenever there are more than 500 records.,2026-09-03,PulseMobile,Technical,1,Negative,Critical,True
+FB-0022,Unexpected downtime hit our team twice this week right during peak business hours.,2026-09-04,PulseHome,Reliability,1,Negative,Critical,True
+FB-0023,Starter tier removed API access without grandfathering existing loyal customers.,2026-09-04,PulseDesk,Pricing,1,Negative,High,True
+FB-0024,"Best support experience I have had all year — friendly, knowledgeable, and thorough.",2026-09-05,PulsePay,Customer Support,5,Positive,Low,True
+FB-0025,Consistently dependable hardware and thoughtful design details throughout PulseHome.,2026-09-05,PulseHome,Product Quality,4,Positive,Low,True
+FB-0026,Severe memory leak causes PulseCloud to crash after five minutes of use on iOS.,2026-09-06,PulseCloud,Technical,1,Negative,Critical,True
+FB-0027,Hidden seat fees make PulsePay much more expensive than advertised on the landing page.,2026-09-07,PulsePay,Pricing,1,Negative,High,True
+FB-0028,Too pricey for small teams now that basic analytics requires the Enterprise plan.,2026-09-07,PulseHome,Pricing,1,Negative,High,True
+FB-0029,Uptime has been mostly steady lately with only one brief hiccup earlier this month.,2026-09-08,PulseCloud,Reliability,3,Neutral,Medium,True
+FB-0030,Live chat agent stayed on the line until our webhook integration worked cleanly.,2026-09-11,PulseCloud,Customer Support,5,Positive,Low,True
+FB-0031,Transparent pricing and switching to the annual plan saved our team nearly 20%.,2026-09-11,PulseHome,Pricing,4,Positive,Low,True
+FB-0032,Scheduled maintenance ran three hours over without any status page update.,2026-09-12,PulseMobile,Reliability,1,Negative,Critical,True
+FB-0033,Service keeps dropping connections and throwing gateway timeout errors all afternoon.,2026-09-14,PulseCloud,Reliability,1,Negative,Critical,True
+FB-0034,Cancelled my subscription last month yet I was billed again this billing cycle.,2026-09-14,PulseCloud,Pricing,1,Negative,High,True
+FB-0035,Arrived two days ahead of schedule with accurate live tracking updates.,2026-09-15,PulseHome,Delivery,5,Positive,Low,True
+FB-0036,Unexpected downtime hit our team twice this week right during peak business hours.,2026-09-16,PulseCloud,Reliability,1,Negative,Critical,True
+FB-0037,"Cost is acceptable for the value delivered, though add-on modules get expensive quickly.",2026-09-16,PulseHome,Pricing,3,Neutral,Medium,True
+FB-0038,Chatbot looped endlessly and would not connect me to a live support agent.,2026-09-16,PulseDesk,Customer Support,1,Negative,High,True
+FB-0039,Great value for money — PulseCloud replaced three separate tools we used to pay for.,2026-09-17,PulseCloud,Pricing,5,Positive,Low,True
+FB-0040,Live chat agent stayed on the line until our webhook integration worked cleanly.,2026-09-19,PulseMobile,Customer Support,5,Positive,Low,True
+FB-0041,Chatbot looped endlessly and would not connect me to a live support agent.,2026-09-19,PulsePay,Customer Support,2,Negative,High,True
+FB-0042,"The mid-tier plan covers most needs, but I wish there were a pay-as-you-go option.",2026-09-19,PulseCloud,Pricing,3,Neutral,Medium,True
+FB-0043,Uptime has been mostly steady lately with only one brief hiccup earlier this month.,2026-09-20,PulseHome,Reliability,3,Neutral,Medium,True
+FB-0044,Waited 48 hours for a ticket reply only to receive a generic copy-pasted FAQ link.,2026-09-20,PulseCloud,Customer Support,2,Negative,High,True
+FB-0045,Scheduled maintenance ran three hours over without any status page update.,2026-09-20,PulseMobile,Reliability,1,Negative,Critical,True
+FB-0046,"Best support experience I have had all year — friendly, knowledgeable, and thorough.",2026-09-21,PulseCloud,Customer Support,5,Positive,Low,True
+FB-0047,Uptime has been mostly steady lately with only one brief hiccup earlier this month.,2026-09-21,PulseMobile,Reliability,3,Neutral,Medium,True
+FB-0048,"Best support experience I have had all year — friendly, knowledgeable, and thorough.",2026-09-22,PulseCloud,Customer Support,5,Positive,Low,True
+FB-0049,Uptime has been mostly steady lately with only one brief hiccup earlier this month.,2026-09-22,PulseDesk,Reliability,3,Neutral,Medium,True
+FB-0050,Finish scratches far too easily even during normal desk use.,2026-09-23,PulseCloud,Product Quality,2,Negative,Medium,True
+FB-0051,Battery drain on PulseDesk doubled after the v4.2 update.,2026-09-23,PulseDesk,Technical,2,Negative,High,True
+FB-0052,Finish scratches far too easily even during normal desk use.,2026-09-23,PulseCloud,Product Quality,2,Negative,Medium,True
+FB-0053,"Reliability is acceptable overall, though status alerts could arrive a bit sooner.",2026-09-23,PulseCloud,Reliability,3,Neutral,Medium,True
+FB-0054,Service keeps dropping connections and throwing gateway timeout errors all afternoon.,2026-09-23,PulseDesk,Reliability,1,Negative,Critical,True
+FB-0055,"Cost is acceptable for the value delivered, though add-on modules get expensive quickly.",2026-09-24,PulseHome,Pricing,3,Neutral,Medium,True
+FB-0056,Fast next-day delivery and the PulseMobile packaging felt super secure.,2026-09-27,PulseMobile,Delivery,5,Positive,Low,True
+FB-0057,Uptime has been mostly steady lately with only one brief hiccup earlier this month.,2026-09-27,PulsePay,Reliability,3,Neutral,Medium,True
+FB-0058,"Reliability is acceptable overall, though status alerts could arrive a bit sooner.",2026-09-27,PulsePay,Reliability,3,Neutral,Medium,True
+FB-0059,"PulsePay works fine for day-to-day basics, though it lacks a few power-user shortcuts.",2026-09-27,PulsePay,Product Quality,3,Neutral,Low,True
+FB-0060,Documentation is outdated and references buttons that no longer exist in the app.,2026-09-27,PulseCloud,Product Quality,2,Negative,Medium,True
+FB-0061,Scheduled maintenance ran three hours over without any status page update.,2026-09-28,PulseMobile,Reliability,1,Negative,Critical,True
+FB-0062,Hidden seat fees make PulseMobile much more expensive than advertised on the landing page.,2026-09-30,PulseMobile,Pricing,1,Negative,High,True
+FB-0063,Fast next-day delivery and the PulseMobile packaging felt super secure.,2026-09-30,PulseMobile,Delivery,5,Positive,Low,True
+FB-0064,Settings menu is cluttered and buries essential privacy controls four levels deep.,2026-10-01,PulseDesk,Product Quality,2,Negative,Medium,True
+FB-0065,"PulseMobile works fine for day-to-day basics, though it lacks a few power-user shortcuts.",2026-10-03,PulseMobile,Product Quality,3,Neutral,Low,True
+FB-0066,Arrived two days ahead of schedule with accurate live tracking updates.,2026-10-04,PulsePay,Delivery,5,Positive,Low,True
+FB-0067,Eco-friendly packaging kept everything intact and delivery was right on time.,2026-10-04,PulseHome,Delivery,5,Positive,Low,True
+FB-0068,Unexpected downtime hit our team twice this week right during peak business hours.,2026-10-05,PulseCloud,Reliability,1,Negative,Critical,True
+FB-0069,Arrived two days ahead of schedule with accurate live tracking updates.,2026-10-05,PulseMobile,Delivery,5,Positive,Low,True
+FB-0070,Transparent pricing and switching to the annual plan saved our team nearly 20%.,2026-10-05,PulseHome,Pricing,5,Positive,Low,True
+FB-0071,"The latest analytics widgets are crisp, accurate, and easy to share with stakeholders.",2026-10-05,PulseDesk,Product Quality,4,Positive,Low,True
+FB-0072,"Reliability is acceptable overall, though status alerts could arrive a bit sooner.",2026-10-05,PulseCloud,Reliability,3,Neutral,Medium,True
+FB-0073,Unexpected downtime hit our team twice this week right during peak business hours.,2026-10-05,PulseCloud,Reliability,1,Negative,Critical,True
+FB-0074,No escalation path for urgent production issues on the standard support tier.,2026-10-06,PulseCloud,Customer Support,1,Negative,High,True
+FB-0075,Fast next-day delivery and the PulsePay packaging felt super secure.,2026-10-06,PulsePay,Delivery,5,Positive,Low,True
+FB-0076,"Reliability is acceptable overall, though status alerts could arrive a bit sooner.",2026-10-06,PulseMobile,Reliability,3,Neutral,Medium,True
+FB-0077,Settings menu is cluttered and buries essential privacy controls four levels deep.,2026-10-07,PulsePay,Product Quality,2,Negative,Medium,True
+FB-0078,My order arrived 7 days late with no proactive update from the courier.,2026-10-07,PulsePay,Delivery,2,Negative,High,True
+FB-0079,Decent overall product that meets expectations without standing out in any huge way.,2026-10-08,PulseDesk,Product Quality,3,Neutral,Low,True
+FB-0080,Uptime has been mostly steady lately with only one brief hiccup earlier this month.,2026-10-08,PulseHome,Reliability,3,Neutral,Medium,True
+FB-0081,Decent overall product that meets expectations without standing out in any huge way.,2026-10-08,PulseDesk,Product Quality,3,Neutral,Low,True
+FB-0082,Tracking stopped updating for a whole week and the package finally showed up damaged.,2026-10-09,PulsePay,Delivery,2,Negative,High,True
+FB-0083,Dashboard takes over 15 seconds to load even on a fast fiber connection.,2026-10-10,PulseHome,Technical,1,Negative,High,True
+FB-0084,Still waiting on my replacement unit after the first shipment was lost in transit.,2026-10-11,PulsePay,Delivery,1,Negative,High,True
+FB-0085,Arrived two days ahead of schedule with accurate live tracking updates.,2026-10-11,PulseCloud,Delivery,5,Positive,Low,True
+FB-0086,Really impressed by how intuitive the new onboarding flow and workspace layout are.,2026-10-12,PulsePay,Product Quality,5,Positive,Low,True
+FB-0087,Notifications arrive hours late or do not show up at all on Android.,2026-10-12,PulsePay,Technical,1,Negative,High,True
+FB-0088,Settings menu is cluttered and buries essential privacy controls four levels deep.,2026-10-13,PulseHome,Product Quality,2,Negative,Medium,True
+FB-0089,Settings menu is cluttered and buries essential privacy controls four levels deep.,2026-10-14,PulseCloud,Product Quality,2,Negative,Medium,True
+FB-0090,Uptime has been mostly steady lately with only one brief hiccup earlier this month.,2026-10-14,PulseDesk,Reliability,3,Neutral,Medium,True
+FB-0091,Flexible starter plan made it easy to try before upgrading our whole department.,2026-10-15,PulsePay,Pricing,4,Positive,Low,True
+FB-0092,Great value for money — PulsePay replaced three separate tools we used to pay for.,2026-10-16,PulsePay,Pricing,5,Positive,Low,True
+FB-0093,Scheduled maintenance ran three hours over without any status page update.,2026-10-16,PulseDesk,Reliability,1,Negative,Critical,True
+FB-0094,Unexpected downtime hit our team twice this week right during peak business hours.,2026-10-17,PulsePay,Reliability,1,Negative,Critical,True
+FB-0095,Live chat agent stayed on the line until our webhook integration worked cleanly.,2026-10-17,PulseCloud,Customer Support,5,Positive,Low,True
+FB-0096,Reliability has been rock solid for six months straight with zero unexpected downtime.,2026-10-17,PulseHome,Product Quality,4,Positive,Low,True
+FB-0097,The parcel was left at the wrong apartment building and customer service took ages to locate it.,2026-10-17,PulseDesk,Delivery,1,Negative,High,True
+FB-0098,Decent overall product that meets expectations without standing out in any huge way.,2026-10-18,PulsePay,Product Quality,3,Neutral,Low,True
+FB-0099,Dark mode contrast makes several dropdown labels almost impossible to read.,2026-10-18,PulsePay,Technical,2,Negative,High,True
+FB-0100,Love the clean interface and snappy keyboard shortcuts; saves our team hours every week.,2026-10-18,PulsePay,Product Quality,5,Positive,Low,True
+FB-0101,Starter tier removed API access without grandfathering existing loyal customers.,2026-10-18,PulseDesk,Pricing,1,Negative,High,True
+FB-0102,Cancelled my subscription last month yet I was billed again this billing cycle.,2026-10-18,PulseDesk,Pricing,2,Negative,High,True
+FB-0103,Decent overall product that meets expectations without standing out in any huge way.,2026-10-19,PulseDesk,Product Quality,3,Neutral,Low,True
+FB-0104,"Best support experience I have had all year — friendly, knowledgeable, and thorough.",2026-10-19,PulseHome,Customer Support,5,Positive,Low,True
+FB-0105,The parcel was left at the wrong apartment building and customer service took ages to locate it.,2026-10-20,PulseDesk,Delivery,1,Negative,High,True
+FB-0106,Hidden seat fees make PulseHome much more expensive than advertised on the landing page.,2026-10-20,PulseHome,Pricing,2,Negative,High,True
+FB-0107,Starter tier removed API access without grandfathering existing loyal customers.,2026-10-20,PulseHome,Pricing,1,Negative,High,True
+FB-0108,Complete outage when syncing data on PulseHome; we lost access during a client demo.,2026-10-21,PulseHome,Technical,1,Negative,Critical,True
+FB-0109,Onboarding checklist skips key integration steps and confuses new teammates.,2026-10-21,PulseCloud,Product Quality,2,Negative,Medium,True
+FB-0110,Consistently dependable hardware and thoughtful design details throughout PulseDesk.,2026-10-21,PulseDesk,Product Quality,5,Positive,Low,True
+FB-0111,Chatbot looped endlessly and would not connect me to a live support agent.,2026-10-21,PulseDesk,Customer Support,2,Negative,High,True
+FB-0112,Solid middle-of-the-road option for small teams getting started.,2026-10-21,PulsePay,Product Quality,3,Neutral,Low,True
+FB-0113,"Since the latest update, PulseCloud crashes immediately on launch every single time.",2026-10-22,PulseCloud,Technical,1,Negative,Critical,True
+FB-0114,"No major complaints so far, just hoping future updates expand reporting customization.",2026-10-22,PulseMobile,Product Quality,3,Neutral,Low,True
+FB-0115,Consistently dependable hardware and thoughtful design details throughout PulseCloud.,2026-10-22,PulseCloud,Product Quality,5,Positive,Low,True
+FB-0116,Quick follow-up email confirmed my refund was processed within two business hours.,2026-10-22,PulsePay,Customer Support,5,Positive,Low,True
+FB-0117,Arrived two days ahead of schedule with accurate live tracking updates.,2026-10-24,PulseMobile,Delivery,5,Positive,Low,True
+FB-0118,No escalation path for urgent production issues on the standard support tier.,2026-10-25,PulseCloud,Customer Support,2,Negative,High,True
+FB-0119,No escalation path for urgent production issues on the standard support tier.,2026-10-26,PulseCloud,Customer Support,1,Negative,High,True
+FB-0120,"Best support experience I have had all year — friendly, knowledgeable, and thorough.",2026-10-27,PulseDesk,Customer Support,5,Positive,Low,True
+FB-0121,Three different agents gave me contradictory instructions on resetting my workspace.,2026-10-27,PulseHome,Customer Support,2,Negative,High,True
+FB-0122,Complete outage when syncing data on PulseMobile; we lost access during a client demo.,2026-10-29,PulseMobile,Technical,1,Negative,Critical,True
+FB-0123,Finish scratches far too easily even during normal desk use.,2026-10-30,PulsePay,Product Quality,2,Negative,Medium,True
+FB-0124,Tracking stopped updating for a whole week and the package finally showed up damaged.,2026-10-30,PulseHome,Delivery,1,Negative,High,True
+FB-0125,Unexpected downtime hit our team twice this week right during peak business hours.,2026-11-01,PulseCloud,Reliability,1,Negative,Critical,True
+FB-0126,Arrived two days ahead of schedule with accurate live tracking updates.,2026-11-02,PulseMobile,Delivery,5,Positive,Low,True
+FB-0127,Refund for the duplicate invoice has been pending for over three weeks.,2026-11-03,PulseDesk,Pricing,1,Negative,High,True
+FB-0128,Transparent pricing and switching to the annual plan saved our team nearly 20%.,2026-11-03,PulseMobile,Pricing,4,Positive,Low,True
+FB-0129,Eco-friendly packaging kept everything intact and delivery was right on time.,2026-11-04,PulseDesk,Delivery,5,Positive,Low,True
+FB-0130,Smooth doorstep delivery and the courier even called ahead to confirm.,2026-11-04,PulseMobile,Delivery,5,Positive,Low,True
+FB-0131,"PulsePay works fine for day-to-day basics, though it lacks a few power-user shortcuts.",2026-11-05,PulsePay,Product Quality,3,Neutral,Low,True
+FB-0132,Flexible starter plan made it easy to try before upgrading our whole department.,2026-11-05,PulseCloud,Pricing,4,Positive,Low,True
+FB-0133,Build quality of PulseDesk is outstanding and it feels noticeably sturdier than older models.,2026-11-06,PulseDesk,Product Quality,4,Positive,Low,True
+FB-0134,Love the clean interface and snappy keyboard shortcuts; saves our team hours every week.,2026-11-07,PulseCloud,Product Quality,5,Positive,Low,True
+FB-0135,Scheduled maintenance ran three hours over without any status page update.,2026-11-07,PulseMobile,Reliability,1,Negative,Critical,True
+FB-0136,Arrived two days ahead of schedule with accurate live tracking updates.,2026-11-07,PulseCloud,Delivery,5,Positive,Low,True
+FB-0137,Love the clean interface and snappy keyboard shortcuts; saves our team hours every week.,2026-11-08,PulseCloud,Product Quality,5,Positive,Low,True
+FB-0138,App freezes on the checkout screen and I was charged twice without an order confirmation!,2026-11-10,PulseMobile,Technical,1,Negative,Critical,True
+FB-0139,Consistently dependable hardware and thoughtful design details throughout PulseCloud.,2026-11-11,PulseCloud,Product Quality,4,Positive,Low,True
+FB-0140,CSV import breaks whenever a text field contains commas or Unicode characters.,2026-11-11,PulseDesk,Technical,2,Negative,High,True
+FB-0141,"Reliability is acceptable overall, though status alerts could arrive a bit sooner.",2026-11-11,PulseDesk,Reliability,3,Neutral,Medium,True
+FB-0142,"The latest analytics widgets are crisp, accurate, and easy to share with stakeholders.",2026-11-11,PulsePay,Product Quality,4,Positive,Low,True
+FB-0143,Starter tier removed API access without grandfathering existing loyal customers.,2026-11-12,PulseMobile,Pricing,2,Negative,High,True
+FB-0144,Chatbot looped endlessly and would not connect me to a live support agent.,2026-11-13,PulseDesk,Customer Support,2,Negative,High,True
+FB-0145,Chatbot looped endlessly and would not connect me to a live support agent.,2026-11-14,PulseHome,Customer Support,1,Negative,High,True
+FB-0146,Documentation is outdated and references buttons that no longer exist in the app.,2026-11-14,PulseCloud,Product Quality,2,Negative,Medium,True
+FB-0147,Uptime has been mostly steady lately with only one brief hiccup earlier this month.,2026-11-15,PulseCloud,Reliability,3,Neutral,Medium,True
+FB-0148,Onboarding checklist skips key integration steps and confuses new teammates.,2026-11-15,PulsePay,Product Quality,2,Negative,Medium,True
+FB-0149,"The interface is workable once you learn where everything lives, which takes a couple days.",2026-11-16,PulsePay,Product Quality,3,Neutral,Low,True
+FB-0150,Uptime has been mostly steady lately with only one brief hiccup earlier this month.,2026-11-17,PulseMobile,Reliability,3,Neutral,Medium,True
+FB-0151,Maya from customer support resolved my migration issue in under ten minutes!,2026-11-18,PulsePay,Customer Support,5,Positive,Low,True
+FB-0152,Data export fails with a 500 server error whenever there are more than 500 records.,2026-11-19,PulseCloud,Technical,1,Negative,Critical,True
+FB-0153,"The latest analytics widgets are crisp, accurate, and easy to share with stakeholders.",2026-11-19,PulsePay,Product Quality,5,Positive,Low,True
+FB-0154,Great value for money — PulseDesk replaced three separate tools we used to pay for.,2026-11-20,PulseDesk,Pricing,5,Positive,Low,True
+FB-0155,Three different agents gave me contradictory instructions on resetting my workspace.,2026-11-20,PulseCloud,Customer Support,2,Negative,High,True
+FB-0156,Cancelled my subscription last month yet I was billed again this billing cycle.,2026-11-21,PulseCloud,Pricing,2,Negative,High,True
+FB-0157,Starter tier removed API access without grandfathering existing loyal customers.,2026-11-22,PulsePay,Pricing,2,Negative,High,True
+FB-0158,No escalation path for urgent production issues on the standard support tier.,2026-11-22,PulseHome,Customer Support,2,Negative,High,True
+FB-0159,Finish scratches far too easily even during normal desk use.,2026-11-24,PulseCloud,Product Quality,2,Negative,Medium,True
+FB-0160,Decent overall product that meets expectations without standing out in any huge way.,2026-11-24,PulseMobile,Product Quality,3,Neutral,Low,True
+FB-0161,Complete outage when syncing data on PulsePay; we lost access during a client demo.,2026-11-26,PulsePay,Technical,1,Negative,Critical,True
+FB-0162,App freezes on the checkout screen and I was charged twice without an order confirmation!,2026-11-26,PulsePay,Technical,1,Negative,Critical,True
+FB-0163,Urgent bug: webhook notifications stopped firing completely since last Tuesday.,2026-11-27,PulseDesk,Technical,1,Negative,Critical,True
+FB-0164,Scheduled maintenance ran three hours over without any status page update.,2026-11-27,PulseHome,Reliability,1,Negative,Critical,True
+FB-0165,Decent overall product that meets expectations without standing out in any huge way.,2026-11-27,PulseHome,Product Quality,3,Neutral,Low,True
+FB-0166,Support closed my unresolved billing ticket without asking if the issue was fixed.,2026-11-27,PulseCloud,Customer Support,2,Negative,High,True
+FB-0167,The parcel was left at the wrong apartment building and customer service took ages to locate it.,2026-11-28,PulseCloud,Delivery,2,Negative,High,True
+FB-0168,Offline mode silently discards edits instead of syncing them when I reconnect.,2026-11-28,PulseCloud,Technical,1,Negative,High,True
+FB-0169,"PulseCloud works fine for day-to-day basics, though it lacks a few power-user shortcuts.",2026-11-29,PulseCloud,Product Quality,3,Neutral,Low,True
+FB-0170,Great value for money — PulsePay replaced three separate tools we used to pay for.,2026-11-29,PulsePay,Pricing,5,Positive,Low,True
+FB-0171,"Cost is acceptable for the value delivered, though add-on modules get expensive quickly.",2026-11-29,PulsePay,Pricing,3,Neutral,Medium,True
+FB-0172,Search filters randomly reset after scrolling down the results list.,2026-11-30,PulseMobile,Technical,2,Negative,High,True
+FB-0173,Unexpected downtime hit our team twice this week right during peak business hours.,2026-11-30,PulsePay,Reliability,1,Negative,Critical,True
+FB-0174,Transparent pricing and switching to the annual plan saved our team nearly 20%.,2026-12-01,PulseCloud,Pricing,5,Positive,Low,True
+FB-0175,Service keeps dropping connections and throwing gateway timeout errors all afternoon.,2026-12-01,PulseMobile,Reliability,1,Negative,Critical,True
+FB-0176,Cancelled my subscription last month yet I was billed again this billing cycle.,2026-12-01,PulsePay,Pricing,2,Negative,High,True
+FB-0177,Transparent pricing and switching to the annual plan saved our team nearly 20%.,2026-12-01,PulseMobile,Pricing,5,Positive,Low,True
+FB-0178,Uptime has been mostly steady lately with only one brief hiccup earlier this month.,2026-12-02,PulseCloud,Reliability,3,Neutral,Medium,True
+FB-0179,Really impressed by how intuitive the new onboarding flow and workspace layout are.,2026-12-03,PulseMobile,Product Quality,4,Positive,Low,True
+FB-0180,Eco-friendly packaging kept everything intact and delivery was right on time.,2026-12-04,PulsePay,Delivery,5,Positive,Low,True
+FB-0181,Eco-friendly packaging kept everything intact and delivery was right on time.,2026-12-04,PulseMobile,Delivery,5,Positive,Low,True
+FB-0182,"Reliability is acceptable overall, though status alerts could arrive a bit sooner.",2026-12-04,PulseMobile,Reliability,3,Neutral,Medium,True
+FB-0183,Finish scratches far too easily even during normal desk use.,2026-12-06,PulsePay,Product Quality,2,Negative,Medium,True
+FB-0184,"Best support experience I have had all year — friendly, knowledgeable, and thorough.",2026-12-06,PulseMobile,Customer Support,5,Positive,Low,True
+FB-0185,Setup took less than ten minutes and the documentation actually matches the UI.,2026-12-07,PulseCloud,Product Quality,5,Positive,Low,True
+FB-0186,Maya from customer support resolved my migration issue in under ten minutes!,2026-12-08,PulseHome,Customer Support,5,Positive,Low,True
+FB-0187,"Reliability is acceptable overall, though status alerts could arrive a bit sooner.",2026-12-08,PulseCloud,Reliability,3,Neutral,Medium,True
+FB-0188,Latest update broke Apple Pay and credit card checkout; error 402 appears every time.,2026-12-09,PulseCloud,Technical,1,Negative,Critical,True
+FB-0189,Customers cannot finish checkout because the payment token expires immediately.,2026-12-09,PulseCloud,Technical,1,Negative,Critical,True
+FB-0190,Offline mode silently discards edits instead of syncing them when I reconnect.,2026-12-10,PulseHome,Technical,2,Negative,High,True
+FB-0191,"Reliability is acceptable overall, though status alerts could arrive a bit sooner.",2026-12-10,PulseDesk,Reliability,3,Neutral,Medium,True
+FB-0192,Standard tier does the job for our budget; nothing surprising good or bad about the invoice.,2026-12-10,PulseDesk,Pricing,3,Neutral,Medium,True
+FB-0193,Chatbot looped endlessly and would not connect me to a live support agent.,2026-12-10,PulsePay,Customer Support,2,Negative,High,True
+FB-0194,Customers cannot finish checkout because the payment token expires immediately.,2026-12-10,PulseMobile,Technical,1,Negative,Critical,True
+FB-0195,Customers cannot finish checkout because the payment token expires immediately.,2026-12-10,PulseMobile,Technical,1,Negative,Critical,True
+FB-0196,Checkout payment fails with error code 402 on PulseMobile after the latest security patch.,2026-12-10,PulseMobile,Technical,1,Negative,Critical,True
+FB-0197,Standard tier does the job for our budget; nothing surprising good or bad about the invoice.,2026-12-11,PulseHome,Pricing,3,Neutral,Medium,True
+FB-0198,Customers cannot finish checkout because the payment token expires immediately.,2026-12-11,PulseMobile,Technical,1,Negative,Critical,True
+FB-0199,Payment gateway error during checkout caused three failed orders in a row today.,2026-12-11,PulsePay,Technical,1,Negative,Critical,True
+FB-0200,Chatbot looped endlessly and would not connect me to a live support agent.,2026-12-12,PulseCloud,Customer Support,1,Negative,High,True
+FB-0201,Billing charge appeared twice when checkout payment failed with an unknown gateway error.,2026-12-12,PulsePay,Technical,1,Negative,Critical,True
+FB-0202,Payment gateway error during checkout caused three failed orders in a row today.,2026-12-12,PulseMobile,Technical,1,Negative,Critical,True
+FB-0203,Waited 48 hours for a ticket reply only to receive a generic copy-pasted FAQ link.,2026-12-13,PulseCloud,Customer Support,2,Negative,High,True
+FB-0204,"Best support experience I have had all year — friendly, knowledgeable, and thorough.",2026-12-13,PulsePay,Customer Support,5,Positive,Low,True
+FB-0205,Service keeps dropping connections and throwing gateway timeout errors all afternoon.,2026-12-13,PulsePay,Reliability,1,Negative,Critical,True
+FB-0206,Card payment verification keeps failing during PulsePay checkout on Chrome and Safari.,2026-12-13,PulsePay,Technical,1,Negative,Critical,True
+FB-0207,Standard tier does the job for our budget; nothing surprising good or bad about the invoice.,2026-12-14,PulseDesk,Pricing,3,Neutral,Medium,True
+FB-0208,Payment gateway error during checkout caused three failed orders in a row today.,2026-12-14,PulsePay,Technical,1,Negative,Critical,True
+FB-0209,Checkout payment fails with error code 402 on PulsePay after the latest security patch.,2026-12-14,PulsePay,Technical,1,Negative,Critical,True
+FB-0210,Love the clean interface and snappy keyboard shortcuts; saves our team hours every week.,2026-12-15,PulseDesk,Product Quality,4,Positive,Low,True
+FB-0211,Design is clean enough; performance is average compared to similar tools we tested.,2026-12-16,PulseCloud,Product Quality,3,Neutral,Low,True
+FB-0212,Video calls inside PulsePay keep stuttering and dropping audio every few minutes.,2026-12-16,PulsePay,Technical,1,Negative,High,True
+FB-0213,Repeated delivery delays on PulsePay orders are becoming really frustrating.,2026-12-16,PulsePay,Delivery,2,Negative,High,True
+FB-0214,No escalation path for urgent production issues on the standard support tier.,2026-12-16,PulseMobile,Customer Support,1,Negative,High,True
+FB-0215,No escalation path for urgent production issues on the standard support tier.,2026-12-16,PulsePay,Customer Support,2,Negative,High,True
+FB-0216,Customers cannot finish checkout because the payment token expires immediately.,2026-12-16,PulseCloud,Technical,1,Negative,Critical,True
+FB-0217,Payment gateway error during checkout caused three failed orders in a row today.,2026-12-17,PulseMobile,Technical,1,Negative,Critical,True
+FB-0218,Card payment verification keeps failing during PulseCloud checkout on Chrome and Safari.,2026-12-17,PulseCloud,Technical,1,Negative,Critical,True
+FB-0219,Solid middle-of-the-road option for small teams getting started.,2026-12-18,PulseMobile,Product Quality,3,Neutral,Low,True
+FB-0220,Phone support kept disconnecting after 20 minutes on hold.,2026-12-18,PulseCloud,Customer Support,1,Negative,High,True
+FB-0221,Customers cannot finish checkout because the payment token expires immediately.,2026-12-18,PulsePay,Technical,1,Negative,Critical,True
+FB-0222,"The interface is workable once you learn where everything lives, which takes a couple days.",2026-12-19,PulseHome,Product Quality,3,Neutral,Low,True
+FB-0223,Data export fails with a 500 server error whenever there are more than 500 records.,2026-12-19,PulseHome,Technical,1,Negative,Critical,True
+FB-0224,Documentation is outdated and references buttons that no longer exist in the app.,2026-12-19,PulsePay,Product Quality,2,Negative,Medium,True
+FB-0225,Starter tier removed API access without grandfathering existing loyal customers.,2026-12-19,PulseCloud,Pricing,2,Negative,High,True
+FB-0226,"PulseHome works fine for day-to-day basics, though it lacks a few power-user shortcuts.",2026-12-19,PulseHome,Product Quality,3,Neutral,Low,True
+FB-0227,Checkout payment fails with error code 402 on PulseMobile after the latest security patch.,2026-12-19,PulseMobile,Technical,1,Negative,Critical,True
+FB-0228,Love the clean interface and snappy keyboard shortcuts; saves our team hours every week.,2026-12-20,PulseCloud,Product Quality,5,Positive,Low,True
+FB-0229,Build quality of PulseDesk is outstanding and it feels noticeably sturdier than older models.,2026-12-20,PulseDesk,Product Quality,4,Positive,Low,True
+FB-0230,Quick follow-up email confirmed my refund was processed within two business hours.,2026-12-20,PulseDesk,Customer Support,5,Positive,Low,True
+FB-0231,Customers cannot finish checkout because the payment token expires immediately.,2026-12-20,PulseCloud,Technical,1,Negative,Critical,True
