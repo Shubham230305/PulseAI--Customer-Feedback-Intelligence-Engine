@@ -242,13 +242,14 @@ pytest -v
 
 ---
 
-## 🎓 Project Purpose
+## 📜 License
 
-PulseAI is an academic B.Tech portfolio project demonstrating practical end-to-end Machine Learning, Natural Language Processing, REST API engineering, SQLite persistence, automated testing, and interactive visualization using locally executable open-source tools.
+This project is developed for academic and educational purposes.
 
 ---
 
 ## 👨‍💻 Project
 
-**PulseAI — Customer Feedback Intelligence Engine**  
-Repository: [Shubham230305/PulseAI--Customer-Feedback-Intelligence-Engine](https://github.com/Shubham230305/PulseAI--Customer-Feedback-Intelligence-Engine)
+**PulseAI — Customer Feedback Intelligence Engine**
+
+An ML and NLP-based application designed for customer feedback analysis, sentiment classification, topic discovery, semantic clustering, and intelligent issue prioritization.
